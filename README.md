@@ -25,3 +25,7 @@ Stemmer was built to support the [Simple Bayes](https://github.com/fredwu/simple
 ## License
 
 Licensed under [MIT](http://fredwu.mit-license.org/).
+
+---
+
+Maintained by [Fred Wu](https://github.com/fredwu) — maker of [Hourbun](https://hourbun.com), simple time tracking and invoicing for freelancers and dev teams.
